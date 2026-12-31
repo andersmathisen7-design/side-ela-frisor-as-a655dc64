@@ -1,0 +1,25 @@
+{
+  "name": "Ela Frisør AS",
+  "short_name": "Ela Frisør",
+  "description": "Ela Frisør AS er en frisørsalong i Trondheim. Vi tilbyr klipp og frisering. Ring eller send oss en e-post for å bestille time.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6b2d5c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

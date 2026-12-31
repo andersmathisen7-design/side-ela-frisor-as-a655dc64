@@ -1,0 +1,14 @@
+# Ela Frisør AS
+
+- Bransje: Frisering og barbering
+- Sted: Trondheim
+- E-post: post@elafrisor.no
+- Telefon: 415 57 676
+
+## Tjenester
+
+- Klipp og frisering: Vi klipper og friserer håret ditt, tilpasset det du ønsker deg.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
